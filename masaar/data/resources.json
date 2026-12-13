@@ -1,0 +1,768 @@
+[
+  {
+    "title": "SQLBolt Interactive SQL Lessons",
+    "provider": "SQLBolt",
+    "url": "https://sqlbolt.com/",
+    "topics": [
+      "sql"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "practice",
+    "free": true,
+    "est_hours": 8,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Kaggle SQL Courses",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/intro-to-sql",
+    "topics": [
+      "sql",
+      "statistics",
+      "ml"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 4,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "PostgreSQL Tutorial",
+    "provider": "PostgreSQL Tutorial",
+    "url": "https://www.postgresqltutorial.com/",
+    "topics": [
+      "sql",
+      "backend"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 12,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Khan Academy Statistics",
+    "provider": "Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability",
+    "topics": [
+      "statistics",
+      "ml"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 30,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Google Statistical Analysis",
+    "provider": "Google",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "topics": [
+      "statistics",
+      "ml"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 15,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "MIT Introduction to Probability",
+    "provider": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/",
+    "topics": [
+      "statistics",
+      "algorithms"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 40,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Storytelling with Data",
+    "provider": "Storytelling with Data",
+    "url": "https://www.storytellingwithdata.com/",
+    "topics": [
+      "data_viz",
+      "business"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 6,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Kaggle Data Visualization",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/data-visualization",
+    "topics": [
+      "data_viz",
+      "statistics"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 4,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Plotly Fundamentals",
+    "provider": "Plotly",
+    "url": "https://plotly.com/python/plotting-basics/",
+    "topics": [
+      "data_viz",
+      "frontend"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 5,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "Google Machine Learning Crash Course",
+    "provider": "Google",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "topics": [
+      "ml",
+      "statistics"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 15,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Kaggle Intro to Machine Learning",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+    "topics": [
+      "ml",
+      "statistics"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 3,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "fast.ai Practical Deep Learning",
+    "provider": "fast.ai",
+    "url": "https://course.fast.ai/",
+    "topics": [
+      "ml",
+      "deep_learning"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 50,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "fast.ai Deep Learning for Coders",
+    "provider": "fast.ai",
+    "url": "https://course.fast.ai/",
+    "topics": [
+      "deep_learning",
+      "ml"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 50,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "PyTorch 60-Minute Blitz",
+    "provider": "PyTorch",
+    "url": "https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html",
+    "topics": [
+      "deep_learning",
+      "ml"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 2,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "DeepLearning.AI Neural Networks",
+    "provider": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/neural-networks-and-deep-learning/",
+    "topics": [
+      "deep_learning",
+      "ml"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 6,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "Hugging Face NLP Course",
+    "provider": "Hugging Face",
+    "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
+    "topics": [
+      "llm",
+      "deep_learning"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 30,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "DeepLearning.AI Prompt Engineering",
+    "provider": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+    "topics": [
+      "llm"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 1,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Andrej Karpathy Zero to Hero",
+    "provider": "YouTube",
+    "url": "https://karpathy.ai/zero-to-hero.html",
+    "topics": [
+      "llm",
+      "deep_learning"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "video",
+    "free": true,
+    "est_hours": 20,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Made With ML MLOps",
+    "provider": "Made With ML",
+    "url": "https://madewithml.com/",
+    "topics": [
+      "mlops",
+      "ml"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 30,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Google MLOps Specialization",
+    "provider": "Google Cloud",
+    "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+    "topics": [
+      "mlops",
+      "ml"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 8,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Microsoft Learn MLOps",
+    "provider": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-mlops",
+    "topics": [
+      "mlops",
+      "ml"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 5,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "Harvard CS50 Data Structures",
+    "provider": "Harvard CS50",
+    "url": "https://cs50.harvard.edu/x/",
+    "topics": [
+      "algorithms",
+      "systems"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 40,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "MIT Introduction to Algorithms",
+    "provider": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/",
+    "topics": [
+      "algorithms"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 40,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "roadmap.sh Data Structures",
+    "provider": "roadmap.sh",
+    "url": "https://roadmap.sh/computer-science",
+    "topics": [
+      "algorithms",
+      "system_design"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "practice",
+    "free": true,
+    "est_hours": 20,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Software Testing Fundamentals",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/software-testing-beginner-course/",
+    "topics": [
+      "testing"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 4,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "PyTest Documentation",
+    "provider": "Pytest",
+    "url": "https://docs.pytest.org/en/stable/",
+    "topics": [
+      "testing"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 6,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Microsoft Learn Testing",
+    "provider": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/visualstudio/test/getting-started-with-unit-testing",
+    "topics": [
+      "testing"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 4,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Operating Systems Three Easy Pieces",
+    "provider": "OSTEP",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "topics": [
+      "systems",
+      "algorithms"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 60,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "MIT Distributed Systems",
+    "provider": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-824-distributed-computer-systems-engineering-spring-2020/",
+    "topics": [
+      "systems",
+      "system_design"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 50,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "roadmap.sh Backend Roadmap",
+    "provider": "roadmap.sh",
+    "url": "https://roadmap.sh/backend",
+    "topics": [
+      "systems",
+      "backend",
+      "system_design"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 20,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "System Design Primer",
+    "provider": "GitHub",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "topics": [
+      "system_design",
+      "backend",
+      "systems"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 30,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Google System Design",
+    "provider": "Google Cloud",
+    "url": "https://cloud.google.com/architecture",
+    "topics": [
+      "system_design",
+      "backend"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 12,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "ByteByteGo Newsletter",
+    "provider": "ByteByteGo",
+    "url": "https://bytebytego.com/",
+    "topics": [
+      "system_design",
+      "backend"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 10,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "REST API Tutorial",
+    "provider": "REST API Tutorial",
+    "url": "https://restfulapi.net/",
+    "topics": [
+      "backend",
+      "testing"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 5,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "FastAPI Tutorial",
+    "provider": "FastAPI",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "topics": [
+      "backend",
+      "testing"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 10,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "PostgreSQL Tutorial",
+    "provider": "PostgreSQL Tutorial",
+    "url": "https://www.postgresqltutorial.com/",
+    "topics": [
+      "backend",
+      "sql"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 12,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "MDN Web Docs",
+    "provider": "Mozilla MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn",
+    "topics": [
+      "frontend",
+      "testing"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 30,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "The Odin Project",
+    "provider": "The Odin Project",
+    "url": "https://www.theodinproject.com/",
+    "topics": [
+      "frontend",
+      "backend"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 100,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "React Learn Documentation",
+    "provider": "React",
+    "url": "https://react.dev/learn",
+    "topics": [
+      "frontend"
+    ],
+    "level": "Intermediate",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 12,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "BABOK Overview",
+    "provider": "IIBA",
+    "url": "https://www.iiba.org/business-analysis/business-analysis-certifications/",
+    "topics": [
+      "business"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 8,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "MIT Dilemmas of Business",
+    "provider": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/sloan-school-of-management/",
+    "topics": [
+      "business",
+      "statistics"
+    ],
+    "level": "Senior",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 30,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "Google Analytics Skillshop",
+    "provider": "Google",
+    "url": "https://skillshop.withgoogle.com/",
+    "topics": [
+      "business",
+      "data_viz"
+    ],
+    "level": "Beginner",
+    "language": "en",
+    "format": "course",
+    "free": true,
+    "est_hours": 12,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "STAR Interview Method",
+    "provider": "CareerOneStop",
+    "url": "https://www.careeronestop.org/JobSearch/Interview/Interviewing-tips.aspx",
+    "topics": [
+      "behavioral",
+      "hr"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "article",
+    "free": true,
+    "est_hours": 2,
+    "last_checked": null,
+    "verified": false
+  },
+  {
+    "title": "Virtual Interview Practice",
+    "provider": "Google Interview Warmup",
+    "url": "https://grow.google/certificates/interview-warmup/",
+    "topics": [
+      "behavioral",
+      "hr"
+    ],
+    "level": "All",
+    "language": "en",
+    "format": "practice",
+    "free": true,
+    "est_hours": 2,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Mahara-Tech Soft Skills",
+    "provider": "Mahara-Tech ITI",
+    "url": "https://maharatech.gov.eg/course/index.php",
+    "topics": [
+      "behavioral",
+      "hr"
+    ],
+    "level": "All",
+    "language": "ar",
+    "format": "course",
+    "free": true,
+    "est_hours": 10,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "EDRAAK Career Skills",
+    "provider": "Edraak",
+    "url": "https://www.edraak.org/",
+    "topics": [
+      "hr",
+      "behavioral",
+      "business"
+    ],
+    "level": "All",
+    "language": "ar",
+    "format": "course",
+    "free": true,
+    "est_hours": 10,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Mahara-Tech AI Courses",
+    "provider": "Mahara-Tech ITI",
+    "url": "https://maharatech.gov.eg/course/index.php",
+    "topics": [
+      "ml",
+      "deep_learning",
+      "llm"
+    ],
+    "level": "All",
+    "language": "ar",
+    "format": "course",
+    "free": true,
+    "est_hours": 20,
+    "last_checked": "2026-11-30",
+    "verified": true
+  },
+  {
+    "title": "Mahara-Tech Web Development",
+    "provider": "Mahara-Tech ITI",
+    "url": "https://maharatech.gov.eg/course/index.php",
+    "topics": [
+      "frontend",
+      "backend",
+      "systems"
+    ],
+    "level": "Beginner",
+    "language": "ar",
+    "format": "course",
+    "free": true,
+    "est_hours": 25,
+    "last_checked": "2026-11-30",
+    "verified": true
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+masaar.db
+.pytest_cache/
+assets/audio_samples/*.wav
+web/node_modules/
+web/dist/
+brand/concepts/renders/

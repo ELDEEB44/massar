@@ -1,0 +1,14 @@
+{
+ "weights": {
+  "coverage": 0.002,
+  "content": 0.097,
+  "level": 0.325,
+  "apriori": 0.066,
+  "cluster": 0.395,
+  "popularity": 0.017,
+  "cf": 0.098
+ },
+ "source": "synthetic-seed (simulated)",
+ "seed": 0,
+ "note": "tuned on simulated personas; rerun evaluate on real data"
+}

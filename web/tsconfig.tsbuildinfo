@@ -1,0 +1,1 @@
+{"root":["./src/api.ts","./src/i18n.ts","./src/main.tsx","./src/store.tsx","./src/components/report.tsx","./src/components/ui.tsx","./src/pages/courses.tsx","./src/pages/home.tsx","./src/pages/interview.tsx","./src/pages/jobs.tsx","./src/pages/profile.tsx","./src/pages/progress.tsx"],"version":"5.6.3"}

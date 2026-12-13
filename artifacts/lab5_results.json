@@ -1,0 +1,75 @@
+{
+ "setup": {
+  "steps": 240,
+  "effective_batch": 32,
+  "context": 64,
+  "train_tokens": 4805,
+  "params": 210391
+ },
+ "accumulation_equivalence": {
+  "2": {
+   "max_abs_diff": 1.0244548320770264e-08,
+   "allclose_1e-6": true
+  },
+  "4": {
+   "max_abs_diff": 1.1175870895385742e-08,
+   "allclose_1e-6": true
+  },
+  "8": {
+   "max_abs_diff": 9.313225746154785e-09,
+   "allclose_1e-6": true
+  }
+ },
+ "checkpointing": {
+  "max_abs_diff": 0.0,
+  "allclose_1e-6": true,
+  "saved_bytes_plain": 29147140,
+  "saved_bytes_checkpointed": 10199044,
+  "saved_ratio": 0.35,
+  "sec_per_step_plain": 0.025,
+  "sec_per_step_checkpointed": 0.0322,
+  "time_overhead": 0.289
+ },
+ "training": {
+  "baseline (batch 32)": {
+   "seconds": 6.23,
+   "val_perplexity": 2015.56,
+   "best_val_perplexity": 364.657,
+   "best_step": 80,
+   "param_drift_vs_baseline": 0.0,
+   "sequences": 7680
+  },
+  "accumulation 4 x 8": {
+   "seconds": 8.25,
+   "val_perplexity": 2015.56,
+   "best_val_perplexity": 364.657,
+   "best_step": 80,
+   "param_drift_vs_baseline": 0.003111802041530609,
+   "sequences": 7680
+  },
+  "small batch 8 (no accumulation)": {
+   "seconds": 2.39,
+   "val_perplexity": 736.187,
+   "best_val_perplexity": 384.943,
+   "best_step": 120,
+   "param_drift_vs_baseline": 0.4404386281967163,
+   "sequences": 1920
+  },
+  "checkpointing": {
+   "seconds": 7.53,
+   "val_perplexity": 2015.56,
+   "best_val_perplexity": 364.657,
+   "best_step": 80,
+   "param_drift_vs_baseline": 0.0,
+   "sequences": 7680
+  },
+  "bf16 autocast": {
+   "seconds": 5.19,
+   "val_perplexity": 2008.077,
+   "best_val_perplexity": 364.631,
+   "best_step": 80,
+   "param_drift_vs_baseline": 0.16293783485889435,
+   "sequences": 7680
+  }
+ }
+}

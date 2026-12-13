@@ -1,0 +1,132 @@
+{
+  "tokenizer": {
+    "vocab_size": 855,
+    "merges": 800
+  },
+  "topic_classifier": {
+    "train_samples": 2184,
+    "test_samples": 386,
+    "test_accuracy": 0.979,
+    "parameters": 122832
+  },
+  "gru_classifier": {
+    "train_samples": 2184,
+    "test_samples": 386,
+    "test_accuracy": 0.933,
+    "parameters": 80528,
+    "train_seconds": 30.4
+  },
+  "rnn_classifier": {
+    "train_samples": 2184,
+    "test_samples": 386,
+    "test_accuracy": 0.852,
+    "parameters": 64016,
+    "train_seconds": 15.4
+  },
+  "lstm_classifier": {
+    "train_samples": 2184,
+    "test_samples": 386,
+    "test_accuracy": 0.938,
+    "parameters": 88784,
+    "train_seconds": 30.3
+  },
+  "word2vec": {
+    "vocab": 747,
+    "pairs": 13094,
+    "dim": 48,
+    "final_loss": 1.216
+  },
+  "tiny_lm": {
+    "train_tokens": 4805,
+    "val_tokens": 790,
+    "steps_run": 276,
+    "best_step": 75,
+    "val_perplexity_before": 1030.6,
+    "train_perplexity": 51.6,
+    "val_perplexity": 363.7,
+    "curve": [
+      [
+        0,
+        1016.54,
+        942.0
+      ],
+      [
+        25,
+        228.22,
+        408.2
+      ],
+      [
+        50,
+        104.45,
+        376.7
+      ],
+      [
+        75,
+        57.76,
+        363.7
+      ],
+      [
+        100,
+        25.97,
+        393.4
+      ],
+      [
+        125,
+        14.67,
+        471.1
+      ],
+      [
+        150,
+        7.83,
+        608.2
+      ],
+      [
+        175,
+        4.37,
+        841.1
+      ],
+      [
+        200,
+        2.99,
+        1218.1
+      ],
+      [
+        225,
+        2.19,
+        1700.6
+      ],
+      [
+        250,
+        1.87,
+        2178.4
+      ],
+      [
+        275,
+        1.61,
+        2950.0
+      ]
+    ],
+    "parameters": 210391,
+    "vocab": 855
+  },
+  "moe_evaluator": {
+    "samples": 4947,
+    "test_mae_points": 3.56,
+    "aux_loss": 1.003,
+    "expert_utilization_pct": [
+      26.9,
+      23.5,
+      25.0,
+      24.6
+    ]
+  },
+  "classifier_config": {
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 128,
+    "max_len": 128,
+    "dropout": 0.1
+  },
+  "seconds": 232.7
+}
